@@ -1,12 +1,12 @@
 import type { AddressInfo } from "net";
 import app from "./app";
-import http from "http";
+import * as http from "http";
 
 const PORT = process.env.PORT || 3000;
 
 const server = http.createServer(app);
 
-server.on("connection", (str) => {
+server.on("connection", (str: any) => {
     const addr = str.address();
     const port = () => {
         if (typeof addr === "string") {

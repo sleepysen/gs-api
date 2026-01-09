@@ -7,13 +7,17 @@
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc"
   },
   "dependencies": {
     "@types/express": "^5.0.6",
     "@types/lowdb": "^2.0.3",
     "enka-network-api": "^5.0.13",
     "express": "^5.2.1",
+    "http": "^0.0.1-security",
     "lowdb": "^7.0.1"
   }
 }

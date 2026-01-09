@@ -1,6 +1,6 @@
 import "./init";
 
-import express from "express";
+import express, { Request, Response } from "express";
 import { enka } from "./init";
 
 const app = express();
@@ -70,11 +70,11 @@ const getCharacter = (id: number) => {
     return result;
 }
 
-app.get("/characters/id/:id", (req, res) => {
+app.get("/characters/id/:id", (req: Request, res: Response) => {
     res.json(getCharacter(req.params.id as unknown as number));
 });
 
-app.get("/api/sync", (req, res) => {
+app.get("/api/sync", (req: Request, res: Response) => {
     enka.syncData();
     res.status(200).json("OK!");
 });
